@@ -3,9 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { EligibilityForm } from "@/components/EligibilityForm";
 
-export const metadata = {
-  title: "Check your case — Karz Mukt",
-};
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Check Your Loan Case — Free First Reading",
+  description:
+    "Tell Karz Mukt about your loan, lender, and pressure from recovery. Get a first reading at no fee; illustrative figures only until a service note is accepted.",
+  path: "/eligibility",
+});
 
 export default function EligibilityPage() {
   return (

@@ -3,11 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 
-export const metadata = {
-  title: "About — Karz Mukt",
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "About Karz Mukt — India's Debt Resolution Desk",
   description:
-    "Karz Mukt is a debt-resolution desk for borrowers in India. We help you face a lender with a clear file. We are not a bank, and we do not promise a waiver.",
-};
+    "Learn how Karz Mukt helps Indian borrowers organise loan files, choose settlement or EMI paths, and speak to lenders with clear paper—not promises of a waiver.",
+  path: "/about",
+});
 
 const principles = [
   {

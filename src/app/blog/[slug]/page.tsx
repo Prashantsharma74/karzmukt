@@ -1,20 +1,37 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { getPost, posts } from "@/lib/posts";
+import { pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }));
 }
 
-export function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  return params.then((resolved) => {
-    const post = getPost(resolved.slug);
-    return {
-      title: post ? `${post.title} — Karz Mukt` : "Note — Karz Mukt",
-      description: post?.dek,
-    };
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getPost(slug);
+  if (!post) {
+    return pageMetadata({
+      title: "Note not found | Karz Mukt",
+      description: "This borrower note is not on the Karz Mukt desk.",
+      path: "/blog",
+      noIndex: true,
+    });
+  }
+
+  return pageMetadata({
+    title: `${post.title} | Karz Mukt`,
+    description: post.dek,
+    path: `/blog/${post.slug}`,
+    openGraphType: "article",
+    keywords: [post.topic, "loan settlement India", "borrower guidance"],
   });
 }
 

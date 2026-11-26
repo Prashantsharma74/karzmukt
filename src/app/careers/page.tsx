@@ -3,11 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 
-export const metadata = {
-  title: "Careers — Karz Mukt",
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Careers at Karz Mukt — Advisor & Desk Roles",
   description:
-    "Sample roles at the Karz Mukt desk. These are illustrations the owner can edit before anyone is hired.",
-};
+    "Sample openings at the Karz Mukt debt-resolution desk. Illustrative listings the owner can edit before hiring—remote India roles in Hindi and English.",
+  path: "/careers",
+});
 
 const roles = [
   {

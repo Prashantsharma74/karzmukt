@@ -1,9 +1,14 @@
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 
-export const metadata = {
-  title: "Terms — Karz Mukt",
-};
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Terms & Disclosures — Karz Mukt Debt Desk",
+  description:
+    "Karz Mukt is a borrower advisory desk in India, not a bank or NBFC. Fees, limitations, privacy, and what we cannot promise about settlements or credit scores.",
+  path: "/legal",
+});
 
 export default function LegalPage() {
   return (

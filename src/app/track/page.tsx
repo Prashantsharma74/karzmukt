@@ -3,9 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Tracker } from "@/components/Tracker";
 
-export const metadata = {
-  title: "Track a case — Karz Mukt",
-};
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Track Your Karz Mukt Case Status Online",
+  description:
+    "Look up an open case with your case ID and mobile number. See status updates from the desk—settlement work in progress, not a lender guarantee.",
+  path: "/track",
+});
 
 export default function TrackPage() {
   return (

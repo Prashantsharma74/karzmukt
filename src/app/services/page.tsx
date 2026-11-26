@@ -3,11 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { chapters, papers } from "@/lib/service-chapters";
 
-export const metadata = {
-  title: "Services — Karz Mukt",
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Loan Settlement & Borrower Services | Karz Mukt",
   description:
-    "How Karz Mukt handles settlement, recovery calls, legal notices, restructuring, several loans at once, and the papers after a loan is closed.",
-};
+    "Settlement files, recovery harassment records, notice replies, EMI restructuring, and multi-loan triage. Fees quoted before lender contact—no bank guarantees.",
+  path: "/services",
+});
 
 export default function ServicesPage() {
   return (

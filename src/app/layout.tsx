@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
 import { Fraunces, Noto_Serif_Devanagari, Outfit } from "next/font/google";
+import { rootMetadata } from "@/lib/seo";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -18,11 +18,7 @@ const devanagari = Noto_Serif_Devanagari({
   variable: "--font-devanagari",
 });
 
-export const metadata: Metadata = {
-  title: "Karz Mukt — Loan settlement guidance in India",
-  description:
-    "Karz Mukt helps borrowers in India organise personal loans and credit cards, record recovery harassment, and ask a lender for a written settlement or a revised EMI. Not a bank. No guaranteed reduction.",
-};
+export const metadata = rootMetadata();
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

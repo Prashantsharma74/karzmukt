@@ -5,18 +5,18 @@
   --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
   --font-hindi: var(--font-devanagari), "Noto Serif Devanagari", serif;
-  --color-ink: #102033;
-  --color-forest: #102033;
-  --color-pine: #1b3348;
-  --color-leaf: #1c6b5c;
-  --color-moss: #2f8f7a;
-  --color-mint: #e7f3ef;
-  --color-gold: #8c6828;
-  --color-gold-2: #c6a15a;
-  --color-cream: #f4f0e6;
-  --color-paper: #fffcf7;
-  --color-line: #e6dfd2;
-  --color-soft: #5c6b78;
+  --color-ink: #071e45;
+  --color-forest: #071e45;
+  --color-pine: #124e96;
+  --color-leaf: #2a9a1c;
+  --color-moss: #54bd46;
+  --color-mint: #e5f6e2;
+  --color-gold: #177a10;
+  --color-gold-2: #54bd46;
+  --color-cream: #f2f6fb;
+  --color-paper: #f8fbfe;
+  --color-line: #d3e2f0;
+  --color-soft: #4a6178;
 }
 
 html {
@@ -28,6 +28,6 @@ body {
 }
 
 ::selection {
-  background: #c6a15a;
-  color: #102033;
+  background: #54bd46;
+  color: #071e45;
 }

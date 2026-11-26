@@ -3,11 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 
-export const metadata = {
-  title: "Example situations — Karz Mukt",
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Example Borrower Situations | Karz Mukt Desk",
   description:
-    "Example situations a debt-resolution desk sees. These are not reviews from named clients and they are not promised outcomes.",
-};
+    "Illustrative cases—missed EMIs, recovery pressure, notices—not named client reviews or promised settlements. See how a debt desk typically reads a file.",
+  path: "/testimonials",
+});
 
 const examples = [
   {

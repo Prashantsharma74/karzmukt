@@ -2,9 +2,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { AdminDesk } from "@/components/AdminDesk";
 
-export const metadata = {
-  title: "Advisor desk — Karz Mukt",
-};
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Advisor desk — Karz Mukt (internal)",
+  description: "Internal advisor tools for Karz Mukt staff. Not intended for public indexing.",
+  path: "/admin",
+  noIndex: true,
+});
 
 export default function AdminPage() {
   return (

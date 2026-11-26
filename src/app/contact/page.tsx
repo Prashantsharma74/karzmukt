@@ -3,11 +3,14 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { site } from "@/lib/site";
 
-export const metadata = {
-  title: "Contact — Karz Mukt",
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Contact Karz Mukt — Talk to an Advisor",
   description:
-    "Write to the Karz Mukt desk. A person reads your note and calls you back. No branch visit, and nothing is sent to a lender from this form.",
-};
+    "Send a note to the Karz Mukt desk. An advisor reads it and calls you back. Nothing goes to your lender from this form, and there is no branch visit.",
+  path: "/contact",
+});
 
 const ways = [
   {

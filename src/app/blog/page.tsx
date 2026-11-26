@@ -4,11 +4,14 @@ import { Header } from "@/components/Header";
 import { Reveal } from "@/components/Reveal";
 import { posts } from "@/lib/posts";
 
-export const metadata = {
-  title: "Notes — Karz Mukt",
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({
+  title: "Borrower Notes on Settlement & Recovery | Karz Mukt",
   description:
-    "Plain notes on loan settlement, recovery calls, legal notices, and what a settled account can do to a credit report in India.",
-};
+    "Plain essays on loan settlement vs longer EMIs, recovery call records, legal notices, and credit reports after closure—for borrowers in India, not lender quotes.",
+  path: "/blog",
+});
 
 export default function BlogPage() {
   return (
