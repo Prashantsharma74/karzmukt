@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "../styles/site.css";
+
+@theme inline {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-hindi: var(--font-devanagari), "Noto Serif Devanagari", serif;
+  --color-ink: #102033;
+  --color-forest: #102033;
+  --color-pine: #1b3348;
+  --color-leaf: #1c6b5c;
+  --color-moss: #2f8f7a;
+  --color-mint: #e7f3ef;
+  --color-gold: #8c6828;
+  --color-gold-2: #c6a15a;
+  --color-cream: #f4f0e6;
+  --color-paper: #fffcf7;
+  --color-line: #e6dfd2;
+  --color-soft: #5c6b78;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c6a15a;
+  color: #102033;
+}

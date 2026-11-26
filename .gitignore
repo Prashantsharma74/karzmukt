@@ -1,0 +1,12 @@
+node_modules
+.tmp
+.next
+out
+.vercel
+*.log
+.env*.local
+data/cases.json
+data/*.db
+data/*.db-wal
+data/*.db-shm
+.tmp
