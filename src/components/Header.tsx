@@ -5,9 +5,11 @@ import { useState } from "react";
 import { site } from "@/lib/site";
 
 const links = [
+  { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
-  { href: "/#process", label: "How it works" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/blog", label: "Blog" },
+  { href: "/careers", label: "Careers" },
+  { href: "/testimonials", label: "Testimonials" },
   { href: "/contact", label: "Contact" },
   { href: "/track", label: "Track case" },
 ];

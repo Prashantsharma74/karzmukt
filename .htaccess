@@ -1,0 +1,31 @@
+# Karz Mukt — Apache front door
+#
+# This file does not replace the Node server. `next dev` and `next start` ignore it.
+# Use it only when Apache is the public door in front of the app, or if a static
+# export is later placed in a folder Apache serves.
+#
+# Point Apache at the Node process with your own ProxyPass / proxy rules.
+# Do not add a rewrite here that sends every URL back to this folder, or you will loop.
+
+RewriteEngine On
+
+# Send plain HTTP to HTTPS. Skip the redirect when a proxy already marked the request https.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# If these files are ever copied under the web root, do not serve them.
+<FilesMatch "(^\.env|\.env\.|package\.json|package-lock\.json)$">
+  Require all denied
+</FilesMatch>
+
+RedirectMatch 404 "(?i)(^|/)\.env"
+RedirectMatch 404 "(?i)\.(db|db-wal|db-shm)$"
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-XSS-Protection "0"
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

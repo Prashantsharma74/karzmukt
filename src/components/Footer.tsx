@@ -14,7 +14,11 @@ export function Footer() {
         </div>
         <div>
           <p className="footer-label">Desk</p>
+          <Link href="/about">About</Link>
           <Link href="/services">Services</Link>
+          <Link href="/blog">Notes</Link>
+          <Link href="/testimonials">Example situations</Link>
+          <Link href="/careers">Careers</Link>
           <Link href="/contact">Contact</Link>
           <Link href="/eligibility">Eligibility form</Link>
           <Link href="/track">Track a case</Link>
